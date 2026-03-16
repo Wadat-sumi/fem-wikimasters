@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1773561149685,
+      "tag": "0000_amusing_whirlwind",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1773561181267,
+      "tag": "0001_early_carnage",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1773561906062,
+      "tag": "0002_conscious_natasha_romanoff",
+      "breakpoints": true
+    }
+  ]
+}
